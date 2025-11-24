@@ -1,0 +1,19 @@
+/* src/index.css */
+
+/* Background color for the whole page */
+body {
+  background-color: #f4f9f4; /* soft greenish background */
+}
+
+/* Custom active style for list-group-item (so active stands out) */
+.list-group-item.active {
+  background-color: #2f9e44 !important; /* a green */
+  border-color: #2f9e44 !important;
+  color: #fff;
+}
+
+/* smaller font-size for <small> inside card titles */
+.card-title small {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
